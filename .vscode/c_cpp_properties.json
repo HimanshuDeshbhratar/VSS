@@ -1,0 +1,23 @@
+{
+  "configurations": [
+      {
+          "name": "Linux",
+          "includePath": [
+              "${workspaceFolder}/**",
+              "/mnt/c/Project/include",
+              "/mnt/c/Project/proto",
+              "/mnt/c/Project/generated",
+              "/usr/include/grpc++",
+              "/usr/include/grpc",
+              "/usr/include/google/protobuf",
+              "/usr/include/spdlog"
+          ],
+          "defines": [],
+          "compilerPath": "/usr/bin/gcc",
+          "cStandard": "c17",
+          "cppStandard": "gnu++17",
+          "intelliSenseMode": "linux-gcc-x64"
+      }
+  ],
+  "version": 4
+}
