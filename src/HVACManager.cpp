@@ -192,10 +192,10 @@ bool HVACManager::setSignalValue(HVACSignal signal, float value) {
 // }
 
 bool HVACManager::setBoolValue(HVACSignal signal, bool value) {
-    kuksa::val::v2::Value valObj;       // ✅ create Value object
-    valObj.set_bool_(value);            // ✅ set boolean value
+    kuksa::val::v2::Value valObj;       //  create Value object
+    valObj.set_bool_(value);            //  set boolean value
     std::string path = toVSSPath(signal);
-    return adapter_->publishValue(path, valObj);  // ✅ correct call
+    return adapter_->publishValue(path, valObj);  // correct call
 }
 
 

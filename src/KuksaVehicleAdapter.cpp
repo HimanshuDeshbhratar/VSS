@@ -21,7 +21,7 @@ public:
     // mLogger = spdlog::stdout_color_mt(loggerName);
 
      if (!spdlog::get(loggerName)) {
-      mLogger = spdlog::stdout_color_mt(loggerName); // update today code 
+      mLogger = spdlog::stdout_color_mt(loggerName); 
     } else {
       mLogger = spdlog::get(loggerName);
     }
